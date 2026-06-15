@@ -22,7 +22,7 @@ export default function Contact() {
         </p>
 
         <div className="reveal flex flex-col sm:flex-row items-center justify-center gap-4 mb-28">
-          <a href="mailto:mohdarifabdullah786@gmail.com"
+          <a href="mailto:mdarifabdullah2007@gmail.com"
             className="inline-flex items-center gap-3 rounded-full no-underline transition-all duration-300 hover:opacity-90 hover:scale-[1.02]"
             style={{background:'var(--neon)', color:'#000',
                     fontSize:'.85rem', fontWeight:500, letterSpacing:'.06em',
@@ -34,7 +34,7 @@ export default function Contact() {
             </svg>
           </a>
 
-          <a href="https://github.com/arif-abdullah" target="_blank" rel="noreferrer"
+          <a href="https://github.com/arif04102007" target="_blank" rel="noreferrer"
             className="inline-flex items-center gap-3 rounded-full no-underline transition-all duration-300 hover:opacity-80"
             style={{border:'1px solid var(--border-mid)', color:'var(--cream)',
                     fontSize:'.85rem', letterSpacing:'.06em',
@@ -52,7 +52,7 @@ export default function Contact() {
             style={{fontSize:'clamp(.9rem,3.5vw,3.4rem)',
                     color:'rgba(237,232,223,0.03)',
                     whiteSpace:'nowrap'}}>
-            mohdarifabdullah786@gmail.com
+            mdarifabdullah2007@gmail.com
           </div>
         </div>
       </div>

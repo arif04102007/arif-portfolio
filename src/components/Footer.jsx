@@ -2,7 +2,7 @@ export default function Footer() {
   const socials = [
     { name:'GitHub',   href:'https://github.com/arif-abdullah' },
     { name:'LinkedIn', href:'https://linkedin.com/in/arif-abdullah' },
-    { name:'Mail',     href:'mailto:mohdarifabdullah786@gmail.com' },
+    { name:'Mail',     href:'mailto:mdarifabdullah2007@gmail.com' },
   ]
   return (
     <footer className="flex justify-between items-center flex-wrap gap-5 px-8 md:px-16 py-10"
